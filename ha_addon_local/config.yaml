@@ -1,5 +1,5 @@
 name: "uni-meter (local build)"
-version: "1.9.0-homewizard"
+version: "1.9.0-local.2"
 slug: "uni_meter_local"
 description: "uni-meter built from local source: HomeWizard P1 -> SMA Speedwire"
 arch:
@@ -10,6 +10,8 @@ init: false
 startup: services
 boot: auto
 host_network: true
+# talk to Supervisor over the per-app Unix socket (bashio >= 0.20.0), not TCP
+supervisor_api_tcp: false
 map:
   - type: addon_config
     read_only: true

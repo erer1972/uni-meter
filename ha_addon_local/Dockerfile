@@ -1,5 +1,5 @@
 ARG BUILD_FROM
-FROM ${BUILD_FROM:-ghcr.io/hassio-addons/base:21.0.4}
+FROM ${BUILD_FROM:-ghcr.io/hassio-addons/base:21.1.1}
 
 RUN apk add --no-cache openjdk17-jre-headless
 
